@@ -1,0 +1,6 @@
+{
+  "name": "Draftline — AI Resume Analyzer",
+  "description": "Analyze resumes against target job descriptions for ATS alignment, skill gaps, impact rewrites, and tailored recruiter outreach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
